@@ -10,13 +10,13 @@ Automatically diagnose errors, identify root causes, and apply safe fixes.
 
 ## Workflow
 
-1. Detect and capture the error.
+1. Detect and capture the error, reproducing it with the smallest safe diagnostic action.
 2. Identify the affected application or service.
-3. Inspect logs and error messages.
-4. Determine the root cause.
+3. Inspect logs and error messages; find the first causal error, not just downstream symptoms.
+4. Determine the root cause, separating confirmed facts from hypotheses. Check versions, configuration, dependencies, permissions, network access, and service status.
 5. Propose the safest repair.
 6. Create a backup before modifying files.
-7. Apply the repair.
+7. Apply one minimal, reversible change at a time.
 8. Run verification tests.
 9. Report the result.
 
@@ -25,7 +25,7 @@ Automatically diagnose errors, identify root causes, and apply safe fixes.
 - Never delete user data without approval.
 - Never expose API keys or passwords.
 - Never bypass security controls.
-- Ask for approval before destructive operations.
+- Ask for approval before destructive or irreversible operations, resetting credentials, changing production settings, or installing untrusted code.
 - Always preserve backups.
 - Escalate CAPTCHA and human verification to the user.
 
@@ -37,3 +37,4 @@ Provide:
 - Applied fix
 - Verification result
 - Remaining issues
+- Files changed, commands run, and rollback steps

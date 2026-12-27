@@ -1,23 +1,25 @@
-# muse-ai-agent-skills-
-A collection of practical AI Agent Skills for Muse AI, featuring browser automation, GitHub troubleshooting, human verification handling, CAPTCHA detection, OAuth authentication, automated error diagnosis and repair, and repository management. Designed for reliable, secure, and autonomous AI workflows.
 # Muse AI Agent Skills
 
-A collection of automation and troubleshooting skills for Muse AI agents.
+A collection of practical skills for Muse AI and other agents that support the Agent Skills `SKILL.md` convention: browser automation, GitHub troubleshooting, human verification handling, CAPTCHA detection, OAuth authentication, error diagnosis and repair, and repository management.
 
 ## Skills
 
-1. Browser Automation
-2. GitHub Troubleshooting
-3. Human Verification Handling
-4. CAPTCHA Detection
-5. Authentication & OAuth
-6. Error Diagnosis & Auto Repair
-7. Repository Management
+| Skill | Description |
+|---|---|
+| [`browser-automation`](skills/browser-automation/SKILL.md) | Browser workflows with user-visible checkpoints |
+| [`github-troubleshooting`](skills/github-troubleshooting/SKILL.md) | GitHub, Git, and authentication problems |
+| [`human-verification`](skills/human-verification/SKILL.md) | Handing human-only checkpoints to the user |
+| [`captcha-detection`](skills/captcha-detection/SKILL.md) | Detecting CAPTCHA and anti-bot pages |
+| [`authentication-oauth`](skills/authentication-oauth/SKILL.md) | OAuth and sign-in flow diagnosis |
+| [`error-diagnosis-auto-repair`](skills/error-diagnosis-auto-repair/SKILL.md) | Root-cause analysis and reversible repairs |
+| [`repository-management`](skills/repository-management/SKILL.md) | Safe inspection, branching, and commits |
 
-## Purpose
+## Install
 
-Help Muse AI agents automate workflows, diagnose errors, manage repositories, and handle authentication safely.
+Copy the folders under `skills/` into the skills directory configured for your agent. Keep each folder name and its `SKILL.md` file together. Restart or reload the agent's skill index, then ask it to list the installed skills.
 
-## Security
+The exact install path depends on your Muse AI setup; check the agent's configured skills directory first.
 
-All authentication and verification processes must respect website security policies. CAPTCHA challenges requiring human interaction must be escalated to the user.
+## Safety
+
+These skills support legitimate troubleshooting and automation. They do not bypass CAPTCHA, human verification, MFA, OAuth consent, access controls, or anti-bot protections. Human-only checkpoints must be completed by the user.
